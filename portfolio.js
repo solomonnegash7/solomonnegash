@@ -1,11 +1,11 @@
 // Edit this file to personalize the site. Use complete https:// links.
-const capstone = "https://github.com/solneg7/SQL-project-1";
+const capstone = "https://github.com/solomonnegash7/SQL-project-1";
 
 const portfolio = {
   name: "Solomon Negash",
   role: "Data Analyst",
   bio: "I use SQL and data visualization to explore customer behavior, track business performance, and help teams make decisions.",
-  github: "https://github.com/solneg7",
+  github: "https://github.com/solomonnegash7",
   linkedin: "", // Paste your LinkedIn profile URL here.
   resume: "",   // Paste a viewer link to your Google Docs resume here.
   email: "",    // Optional public contact address.
