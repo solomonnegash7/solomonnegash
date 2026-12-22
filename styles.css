@@ -1,0 +1,81 @@
+:root { --ink:#161917; --line:#dfe2dc; --accent:#acf054 }
+* { box-sizing:border-box }
+html { scroll-behavior:smooth }
+body { margin:0; color:var(--ink); background:#fcfdfa; font:16px/1.55 Arial, sans-serif }
+.wrap { width:min(86%,1140px); margin:auto }
+a,button { color:inherit; font:600 15px Arial,sans-serif; text-decoration:none; cursor:pointer }
+button { background:none; border:0; padding:0 }
+a:hover,button:hover { color:#487c10 }
+:focus-visible { outline:3px solid #548a24; outline-offset:5px }
+.skip { position:absolute; top:-60px; background:white; padding:10px }
+.skip:focus { top:5px }
+header { border-bottom:1px solid var(--line) }
+.bar,.brand,nav,.actions,.heading,.links,footer { display:flex; align-items:center }
+.bar { height:86px; gap:42px }
+.brand { gap:11px; font-size:20px; letter-spacing:-.8px; margin-right:auto }
+nav { gap:34px }
+nav a { font-weight:500 }
+.button { display:inline-flex; align-items:center; justify-content:center; border:1px solid; border-radius:9px; padding:12px 19px; gap:15px }
+.button:hover { background:var(--accent); color:var(--ink); border-color:var(--ink) }
+.dark { background:var(--ink); border-color:var(--ink); color:white; padding:15px 22px }
+.dark span { font:21px/16px Arial }
+[hidden] { display:none!important }
+section { padding:58px 0; border-bottom:1px solid var(--line) }
+.intro { display:grid; grid-template-columns:58% 42%; align-items:center; padding:54px 0 }
+.art { width:100%; display:block }
+.role,small { font:600 14px monospace; letter-spacing:1px; text-transform:uppercase }
+.role { display:flex; gap:13px; align-items:center }
+.role:before { content:""; width:10px; height:10px; background:#90d52e; box-shadow:0 0 0 5px #ebf9d7; border-radius:50%; margin-left:5px }
+h1,h2,h3,p { margin:0 }
+h1 { font-size:clamp(48px,5.85vw,78px); letter-spacing:-.07em; line-height:1.06; margin:23px 0 18px }
+h1:after { content:"."; color:#89cc2b }
+p { color:#555b56; margin-top:12px }
+.intro p,#contact p { font-size:clamp(18px,1.52vw,21px); max-width:535px; letter-spacing:-.35px }
+.actions { gap:22px; margin-top:30px; flex-wrap:wrap }
+.actions svg { display:block }
+.actions .button { margin-right:6px }
+.heading,.links,footer { justify-content:space-between; gap:12px }
+h2 { font-size:clamp(30px,3vw,40px); line-height:1.15; letter-spacing:-.055em }
+h3 { font-size:22px; line-height:1.22; letter-spacing:-.85px }
+.grid { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; margin-top:32px }
+article { border:1px solid var(--line); border-radius:16px; overflow:hidden; display:flex; flex-direction:column; background:white }
+article img { width:100%; display:block }
+article>div { padding:24px; display:flex; flex-direction:column; flex:1 }
+.tags { display:flex; flex-wrap:wrap; gap:6px; margin:20px 0 26px }
+.tags span { background:#f3f5f1; padding:5px 8px; border-radius:5px; font:12px monospace }
+.links { border-top:1px solid var(--line); padding-top:19px; margin-top:auto }
+#jobs>div { display:grid; grid-template-columns:32% auto; margin-top:32px }
+small { font-size:12px; margin-top:6px }
+footer { padding:30px 0; font-size:14px }
+dialog { width:min(92%,640px); padding:32px; border:0; border-radius:16px; color:inherit }
+dialog::backdrop { background:#10181380 }
+dialog button { float:right; font-size:28px; margin-left:15px }
+dialog h2 { font-size:28px }
+pre { background:#eff3ec; padding:16px; overflow:auto; font-size:14px; border-radius:8px }
+dialog .button { margin-top:12px }
+@media(max-width:950px){
+ .wrap { width:91% }
+ .bar,nav { gap:20px }
+ .grid { gap:14px }
+ article>div { padding:16px }
+ h3 { font-size:19px }
+}
+@media(max-width:760px){
+ .bar { flex-wrap:wrap; height:auto; padding:16px 0 }
+ nav { width:100%; order:3; justify-content:space-between; gap:0 }
+ a,button { font-size:14px }
+ .bar .button { padding:9px 12px }
+ .brand { font-size:17px; gap:6px }
+ .brand img { width:24px }
+ .grid,.intro,#jobs>div { grid-template-columns:100%; gap:22px }
+ .intro { padding:48px 0 20px }
+ h1 { font-size:clamp(35px,10.5vw,66px); margin:18px 0 14px }
+ .art { width:min(84%,365px); margin:auto }
+ section { padding:36px 0 }
+ .heading { flex-wrap:wrap }
+ h2 { font-size:clamp(23px,6vw,32px) }
+ article>div { padding:22px }
+ .grid { margin-top:24px }
+ dialog { padding:20px }
+}
+@media(prefers-reduced-motion:reduce){ html { scroll-behavior:auto } }

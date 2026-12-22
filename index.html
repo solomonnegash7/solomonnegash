@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data analyst portfolio</title>
+<meta name="description" content="Data analyst portfolio featuring SQL projects, skills and experience.">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="styles.css">
+<script defer src="portfolio.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#projects">Skip to projects</a>
+<header><div class="wrap bar">
+<a class="brand" href="#top"><img src="mark.svg" width="31" height="31" alt=""><span id="brand"></span></a>
+<nav aria-label="Main"><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+<a class="button" data-link="resume">Resume ↗</a>
+</div></header>
+<main class="wrap">
+<noscript>Please enable JavaScript to view the portfolio.</noscript>
+<section class="intro" aria-label="About">
+<div><div class="role" id="role"></div>
+<h1 id="name"></h1><p id="bio"></p>
+<div class="actions"><a href="#projects" class="button dark">View projects <span>↓</span></a><a data-link="github" aria-label="GitHub"></a><a data-link="linkedin" aria-label="LinkedIn"></a></div>
+</div><img class="art" src="growth.svg" alt="">
+</section>
+<section id="projects">
+<div class="heading"><h2>Selected projects</h2><a data-link="github">View GitHub ↗</a></div>
+<div class="grid" id="cards"></div>
+</section>
+<section id="skills"><h2>Skills</h2><div class="grid" id="tools"></div></section>
+<section id="experience"><div class="heading"><h2>Experience</h2><a data-link="resume">View resume ↗</a></div><div id="jobs"></div></section>
+<section id="contact"><h2>Get in touch</h2><p id="invite"></p>
+<div class="actions"><a class="button dark" data-link="linkedin">LinkedIn ↗</a><a data-link="email">Email ↗</a><a data-link="github">GitHub ↗</a></div></section>
+</main>
+<footer class="wrap"><span id="copyright"></span><a href="#top">Back to top ↑</a></footer>
+<dialog aria-labelledby="title"><form method="dialog"><button aria-label="Close">×</button></form><h2 id="title"></h2><p id="detail"></p><pre hidden></pre><a class="button dark" id="source" hidden>View repository ↗</a></dialog>
+</body></html>
