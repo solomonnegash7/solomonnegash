@@ -6,7 +6,7 @@ const portfolio = {
   role: "Data Analyst",
   bio: "I use SQL and data visualization to explore customer behavior, track business performance, and help teams make decisions.",
   github: "https://github.com/solomonnegash7",
-  linkedin: "", // Paste your LinkedIn profile URL here.
+  linkedin: "https://www.linkedin.com/in/solomon-negash-ba0a36457/",
   resume: "",   // Paste a viewer link to your Google Docs resume here.
   email: "",    // Optional public contact address.
   invite: "Have a project in mind or a question about my work? Let’s connect.",
