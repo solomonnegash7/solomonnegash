@@ -73,7 +73,7 @@ ORDER BY genre, title;`
     ["Data Analysis", "Excel, Power BI and Tableau for comparing revenue, tracking customer spending and analyzing demand"],
     ["Programming", "Python, SQL queries, conditional logic, subqueries and window functions"],
     ["Data & Databases", "SSMS, PostgreSQL, relational table design, joins, record updates and handling missing values"],
-    ["IT & Systems", "Networking, troubleshooting, version control with GitHub and website deployment with GitHub Pages"]
+    ["IT & Systems", "Git and GitHub Pages"]
   ],
   experience: [
     { role: "DVD Rental Database", organization: "SQL capstone project", dates: "Project experience",
