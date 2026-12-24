@@ -70,9 +70,9 @@ ORDER BY genre, title;`
     }
   ],
   skills: [
-    ["Data preparation", "Table design, data types, inserts and updates"],
-    ["SQL analysis", "Joins, grouping, subqueries and common table expressions"],
-    ["Business analysis", "Revenue comparisons, customer spending and product demand"]
+    ["Data preparation", "Table design, data types, record updates and handling missing values"],
+    ["SQL analysis", "Joins, aggregations, subqueries, CTEs and window functions"],
+    ["Business analysis", "Comparing store revenue, analyzing customer spending and ranking films by rental demand"]
   ],
   experience: [
     { role: "DVD Rental Database", organization: "SQL capstone project", dates: "Project experience",
