@@ -79,3 +79,5 @@ dialog .button { margin-top:12px }
  dialog { padding:20px }
 }
 @media(prefers-reduced-motion:reduce){ html { scroll-behavior:auto } }
+@media(min-width:761px){ #skills #tools { grid-template-columns:repeat(2,minmax(0,1fr)) } }
+@media(min-width:1024px){ #skills #tools { grid-template-columns:repeat(4,minmax(0,1fr)) } }
