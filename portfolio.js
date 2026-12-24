@@ -70,9 +70,10 @@ ORDER BY genre, title;`
     }
   ],
   skills: [
-    ["Data preparation", "Table design, data types, record updates and handling missing values"],
-    ["SQL analysis", "Joins, aggregations, subqueries, CTEs and window functions"],
-    ["Business analysis", "Comparing store revenue, analyzing customer spending and ranking films by rental demand"]
+    ["Data Analysis", "Revenue comparisons, customer spending patterns and demand analysis"],
+    ["Programming", "SQL queries, conditional logic, subqueries and window functions"],
+    ["Data & Databases", "Relational table design, joins, record updates and handling missing values"],
+    ["IT & Systems", "Version control with GitHub and website deployment with GitHub Pages"]
   ],
   experience: [
     { role: "DVD Rental Database", organization: "SQL capstone project", dates: "Project experience",
