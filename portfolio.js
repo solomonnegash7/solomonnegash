@@ -70,8 +70,8 @@ ORDER BY genre, title;`
     }
   ],
   skills: [
-    ["Data Analysis", "Revenue comparisons, customer spending patterns and demand analysis"],
-    ["Programming", "SQL queries, conditional logic, subqueries and window functions"],
+    ["Data Analysis", "Excel, Power BI and Tableau for comparing revenue, tracking customer spending and analyzing demand"],
+    ["Programming", "Python, SQL queries, conditional logic, subqueries and window functions"],
     ["Data & Databases", "Relational table design, joins, record updates and handling missing values"],
     ["IT & Systems", "Version control with GitHub and website deployment with GitHub Pages"]
   ],
