@@ -67,6 +67,31 @@ SELECT genre, title, rentals
 FROM ranked
 WHERE position = 1
 ORDER BY genre, title;`
+    },
+    {
+      "title": "E-commerce delivery delays",
+      "description": "Compare delivery times across regions and service levels using 1,200 simulated orders.",
+      "tags": [
+        "Python",
+        "CSV",
+        "Logistics"
+      ],
+      "art": "trend",
+      "repo": "https://github.com/solomonnegash7/delivery-delays",
+      "detail": "The West accounted for 75 of 158 late deliveries despite receiving only 21% of orders. Allowing one extra day reduced the late count to 84 without changing any delivery times. The dashboard shows why the definition of “late” matters."
+    },
+    {
+      "title": "IT help desk response times",
+      "description": "Check how often 900 simulated tickets met their first-response targets across four support queues.",
+      "tags": [
+        "SQLite",
+        "Python",
+        "SLA analysis"
+      ],
+      "art": "bars",
+      "repo": "https://github.com/solomonnegash7/helpdesk-sla",
+      "detail": "The Network queue missed 60 of 164 targets (36.6%), compared with 20% across all tickets. It also had the highest miss rate within each priority. This query uses the scored view in analysis.sql.",
+      "sql": "SELECT category, COUNT(*) AS tickets, SUM(missed) AS misses,\n       ROUND(100.0 * AVG(missed), 1) AS miss_pct\nFROM scored\nGROUP BY category\nORDER BY miss_pct DESC, category;"
     }
   ],
   skills: [
